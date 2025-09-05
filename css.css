@@ -1,0 +1,31 @@
+div
+{
+background-color: beige;
+width: 15rem;
+height: 15rem;
+overflow: hidden;
+margin-left: 40rem;
+}
+img
+{
+    width: 15rem;
+}
+body
+{
+    background-color:aquamarine;
+}
+ul
+{
+    display: flex;
+    flex-direction: row;
+    animation-name: porcaria;
+    animation-duration: 8s;
+    animation-iteration-count: infinite;
+}
+@keyframes porcaria
+{
+    0 {transform: translate(0);}
+    33% {transform:translate(-15rem)}
+    66% {transform:translate(-30rem)}
+    100% {transform:translate(0rem)}
+}
